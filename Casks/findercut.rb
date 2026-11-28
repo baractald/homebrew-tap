@@ -2,8 +2,7 @@ cask "findercut" do
   version "1.0.4"
   sha256 "8e8b5f43e0d57ed53a8b82be3805be4a18d3fe65d63e50d98af77a1d97805bc9"
 
-  url "https://github.com/baractald/FinderCut/releases/download/v#{version}/FinderCut-v#{version}-arm64.dmg",
-      verified: "github.com/baractald/FinderCut/"
+  url "https://github.com/baractald/FinderCut/releases/download/v#{version}/FinderCut-v#{version}-arm64.dmg"
   name "FinderCut"
   desc "Menu bar utility for Cmd+X cut and Cmd+V move in Finder"
   homepage "https://findercut.oneman.work/"
